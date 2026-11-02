@@ -5,3 +5,6 @@
 - `notebooks/` the original notebooks with stored outputs (integrity and leakage checks; all five models for the Phase 2 final presentation).
 - `data/` the compressed one-minute and two-minute research datasets. Unzip into this folder before running.
 - `FIXES.md` the six problems found in the first evaluation, what was done about each and what remains.
+- `experiments/` the small experiments behind the decisions recorded in `FIXES.md` (BiLSTM and XGBoost settings).
+- `notebooks/03_...` and `04_...` executed notebooks of the earlier nine-channel run and of the corrected six-channel run, with their stored outputs.
+- `../results/earlier_nine_channel_run_model_results.csv` the results of the earlier nine-channel run (the source of the BiLSTM PR-AUC 0.654 quoted in the report).
