@@ -11,3 +11,6 @@ pipeline/temporary_aligned_channels/
 pipeline/individual_channel_csvs/
 # raw channel archives are too large for GitHub (see README, Data)
 pipeline/channels/*.zip
+
+# local-only material (presentations, earlier phases); not published
+documents/
