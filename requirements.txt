@@ -1,0 +1,8 @@
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.5
+xgboost>=2.0
+torch>=2.2          # CPU build is enough
+matplotlib>=3.8
+scipy>=1.11
+jupyter>=1.0        # only for the notebooks

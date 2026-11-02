@@ -1,0 +1,3 @@
+fold,threshold,alarms,truth_pred_00,truth_pred_01,truth_pred_03,truth_pred_10,truth_pred_11,truth_pred_13,truth_pred_30,truth_pred_31,truth_pred_33,events_anomaly_events,events_anomaly_touched,events_anomaly_majority_correct,events_gap_events,events_gap_touched,events_gap_majority_correct
+Fold 2 (dev),0.7,10775,509377,46,3601,7,1796,0,13361,106,5226,2,1,1,65,17,14
+Fold 3 (HOLDOUT),0.7,2657,260074,363,37,1457,0,0,772,154,2103,1,0,0,26,6,6

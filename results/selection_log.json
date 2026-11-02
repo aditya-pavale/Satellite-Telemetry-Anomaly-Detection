@@ -1,0 +1,18 @@
+{
+ "variants_tried": [
+  "Stage 1 + availability features (8+4 features), same XGBoost settings",
+  "Threshold chosen as the grid value (0.10..0.90, step 0.05) with the best mean F1 on dev folds 1 and 2",
+  "Stage 2: rule baseline and four learned configurations (no group-8, with group-8, + availability age, nine-channel)",
+  "Final pipeline: Stage 1 XGBoost+Avail at dev-chosen threshold, Stage 2 learned no-group-8 + availability age"
+ ],
+ "dev_chosen_thresholds": {
+  "XGBoost": [
+   0.65,
+   0.27553972492875345
+  ],
+  "XGBoost+Avail": [
+   0.7,
+   0.29240356394012335
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+model,fold,n_anom,n_gap,anom_recall,gap_recall,bal_acc,note,pr_auc,roc_auc,anom_events_correct,anom_events,gap_events_correct,gap_events
+Rule: group-8 flag on -> Anomaly,Fold 1 (dev),2215.0,8703.0,0.999548532731377,1.0,0.9997742663656886,,,,,,,
+"S2 learned, no group-8 (six-channel)",Fold 1 (dev),,,,,,no Anomaly in training,,,,,,
+"S2 learned, with group-8 (leaky upper bound)",Fold 1 (dev),,,,,,no Anomaly in training,,,,,,
+"S2 learned, no group-8, + availability",Fold 1 (dev),,,,,,no Anomaly in training,,,,,,
+"S2 learned, no group-8 (nine-channel, caveat)",Fold 1 (dev),,,,,,no Anomaly in training,,,,,,
+Rule: group-8 flag on -> Anomaly,Fold 2 (dev),1803.0,18693.0,0.9994453688297282,1.0,0.9997226844148641,,,,,,,
+"S2 learned, no group-8 (six-channel)",Fold 2 (dev),1803.0,18693.0,0.9994453688297282,0.42219012464558925,0.7108177467376587,,0.6942963556321982,0.7967956364386003,2.0,2.0,60.0,65.0
+"S2 learned, with group-8 (leaky upper bound)",Fold 2 (dev),1803.0,18693.0,0.9994453688297282,1.0,0.9997226844148641,,0.9994941588375347,0.9994667909505721,2.0,2.0,65.0,65.0
+"S2 learned, no group-8, + availability",Fold 2 (dev),1803.0,18693.0,1.0,0.7799176162199754,0.8899588081099876,,0.3036718009745737,0.8882426202944805,2.0,2.0,62.0,65.0
+"S2 learned, no group-8 (nine-channel, caveat)",Fold 2 (dev),1803.0,18693.0,0.9994453688297282,0.2965816080885893,0.6480134884591587,,0.6863256036966198,0.7527180502641879,2.0,2.0,59.0,65.0
+Rule: group-8 flag on -> Anomaly,Fold 3 (HOLDOUT),1457.0,3029.0,0.0,1.0,0.5,,,,,,,
+"S2 learned, no group-8 (six-channel)",Fold 3 (HOLDOUT),1457.0,3029.0,0.0,0.2568504456916474,0.1284252228458237,,0.3277867822736061,0.22396540601683154,0.0,1.0,21.0,26.0
+"S2 learned, with group-8 (leaky upper bound)",Fold 3 (HOLDOUT),1457.0,3029.0,0.0,1.0,0.5,,0.24829098447388132,0.0899086229590735,0.0,1.0,26.0,26.0
+"S2 learned, no group-8, + availability",Fold 3 (HOLDOUT),1457.0,3029.0,0.0,0.9491581379993397,0.47457906899966984,,0.3144741979319079,0.22161158673658637,0.0,1.0,26.0,26.0
+"S2 learned, no group-8 (nine-channel, caveat)",Fold 3 (HOLDOUT),1457.0,3029.0,1.0,0.2551997358864312,0.6275998679432155,,0.37776740647286383,0.6103486475848994,1.0,1.0,21.0,26.0

@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pkl
+*.npy
+.~lock*
+# unzipped / generated data (the .zip files in modelling/data are tracked)
+modelling/research_dataset_*.csv
+pipeline/research_dataset_*.csv
+pipeline/temporary_aligned_channels/
+pipeline/individual_channel_csvs/
+# raw channel archives are too large for GitHub (see README, Data)
+pipeline/channels/*.zip
