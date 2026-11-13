@@ -1,0 +1,11 @@
+Subsystem,Category,30s_rows,Duration_seconds,Duration_hours,Duration_days
+subsystem_1,Normal,8257223,247716690,68810.19166666667,2867.0913194444443
+subsystem_1,Communication Gap,133842,4015260,1115.35,46.47291666666667
+subsystem_1,Rare Event,0,0,0.0,0.0
+subsystem_1,Anomaly,32935,988050,274.4583333333333,11.43576388888889
+subsystem_1,Invalid Segment,0,0,0.0,0.0
+subsystem_5,Normal,8257227,247716810,68810.225,2867.092708333333
+subsystem_5,Communication Gap,133842,4015260,1115.35,46.47291666666667
+subsystem_5,Rare Event,0,0,0.0,0.0
+subsystem_5,Anomaly,32931,987930,274.425,11.434375
+subsystem_5,Invalid Segment,0,0,0.0,0.0
